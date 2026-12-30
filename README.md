@@ -1,7 +1,5 @@
-## Hi there 👋
-
-
 ### Hey, I'm Aneesha 👋
+
 
 I'm a **Software Developer** based in Johannesburg, South Africa, with a Diploma in Systems Development and an Oracle Java SE 8 certification.
 
