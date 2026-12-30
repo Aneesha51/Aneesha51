@@ -24,5 +24,5 @@ Java · JavaScript · React · React Native · Next.js · Spring Boot · Tailwin
 
 #### Let's connect
 
-[Portfolio](https://portfolioaneesha51.netlify.app/) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL_ADDRESS)
+[Portfolio](https://portfolioaneesha51.netlify.app/) · [LinkedIn](https://linkedin.com/in/aneesha-rangan-41b171196) · 
 
